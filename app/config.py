@@ -58,6 +58,9 @@ class Config:
     APP_NAME: str = os.getenv("APP_NAME", "InterviewIQ")
     APP_URL: str = os.getenv("APP_URL", "http://localhost:5000")
 
+    ADMIN_EMAIL: str = os.getenv("ADMIN_EMAIL", "admin@smarthire.ai")
+    ADMIN_PASSWORD: str = os.getenv("ADMIN_PASSWORD", "Admin@123")
+
     WTF_CSRF_ENABLED: bool = True
     SESSION_COOKIE_SECURE: bool = False
     SESSION_COOKIE_HTTPONLY: bool = True
