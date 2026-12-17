@@ -1,4 +1,5 @@
-FROM python:3.12-slim
+# 3.11, not 3.12: language-tool-python 2.8.1 imports distutils, removed in 3.12.
+FROM python:3.11-slim
 
 WORKDIR /app
 
